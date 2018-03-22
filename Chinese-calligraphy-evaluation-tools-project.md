@@ -1,1 +1,1 @@
-# Chinese calligraphy evaluation tools project
+This is the Chinese calligraphy evaluation tools project.
